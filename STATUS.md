@@ -4,7 +4,7 @@
 
 ## 1. Current Working Status
 
-- **Description:** GitHub description is a placeholder; component scope remains unclassified.
+- **Description:** Data backup engine component for SigmaOS, inspired by Deja Dup (declared scaffold; see STATUS.md).
 - **Working State:** **Implemented & Tested**
 - **Component Metadata:** Name `SigmaOS-data-backup-engine` · Version `0.1.0` · Kind `storage` · Category `Storage`
 - **Declared Maturity:** `Implemented` | **Active Registry (`COMPONENTS-ACTIVE.toml`):** No
