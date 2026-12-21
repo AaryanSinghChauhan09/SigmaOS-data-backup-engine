@@ -7,7 +7,7 @@ description = "Scaffold stub — consolidated into SigmaOS-data-protection"
 upstream = []
 
 [contract]
-provides = ["component"]
+provides = ["sigmaos-data-backup-engine"]
 depends_on = []
 
 [maturity]
