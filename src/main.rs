@@ -1,3 +1,5 @@
+#![forbid(unsafe_code)]
+
 //! data-backup-engine — execution plan CLI.
 //!
 //! Commands: add <step> | list | validate | run | clear | stats
